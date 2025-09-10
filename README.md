@@ -1,7 +1,7 @@
 # ㄉㄞˊ意 Huâ 喀那
 
 
-![](screenshot.png)
+<img src="screenshot.png" height="256" />
 
 
 鉤咂習裡ㄅㄨㄣˋ五「万葉仮名」，啊爛機罵五「**Huâ 喀那（華仮名）**」！
